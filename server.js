@@ -28,10 +28,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
-  "https://ecommerce.vercel.app",
+  "https://ecommerce-phi-lake-19.vercel.app",
  "http://localhost:5173", // for local testing
 ];
-
 
 app.use(
   cors({
